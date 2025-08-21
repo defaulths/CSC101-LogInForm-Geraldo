@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <form id="loginForm" action="action_page.php" method="post" aria-label="Login Form" novalidate>
+    <div class="imgcontainer">
+      <h1 class="title-text">HELLO WORLD!</h1>
+    </div>
+
+    <div class="container">
+      
+      <div class="input-group">
+        <input type="text" id="uname" name="uname" placeholder=" " required>
+        <label for="uname">Username</label>
+        <img src="user.png" alt="User Icon" class="input-icon">
+        <small class="error" id="unameError"></small>
+      </div>
+
+      <div class="input-group">
+        <input type="password" id="psw" name="psw" placeholder=" " required minlength="6">
+        <label for="psw">Password</label>
+        <img src="padlock.png" alt="Lock Icon" class="input-icon">
+        <small class="error" id="pswError"></small>
+      </div>
+
+      <button type="submit">Login</button>
+      <label class="remember">
+        <input type="checkbox" name="remember" checked> Remember me
+      </label>
+    </div>
+
+    <div class="container secondary">
+      <span class="psw"><a href="#">Forgot password?</a></span>
+    </div>
+  </form>
+
+  <script src="script.js"></script>
+</body>
+</html>
